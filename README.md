@@ -4,6 +4,14 @@ M.Sc. graduate in **Molecular Biotechnology & Bioinformatics** from Uppsala Univ
 
 ---
 
+### Data Engineering & Analytics
+
+#### 🔹 [Olist E-Commerce & Logistics ELT Pipeline](https://github.com/lukasble/ecommerce-logistics-pipeline)
+- Containerized ELT pipeline orchestrated with Apache Airflow to ingest ~100,000 Brazilian e-commerce orders (9 relational CSVs) via the Kaggle API into Snowflake (`BRONZE`), transform them into a star schema (`SILVER`) and reporting views (`GOLD`), and visualize revenue trends, product categories, and regional delivery lead times in Power BI.
+- **Tech Stack:** Python, Apache Airflow, Snowflake, SQL, Docker / Docker Compose, Power BI, Kaggle API
+
+---
+
 ### Machine Learning & Explainable AI
 
 #### 🔹 [Containerized Explainable AI Pipeline](https://github.com/lukasble/containerized-explainable-AI-pipeline) *(Coming Soon)*
@@ -55,8 +63,9 @@ M.Sc. graduate in **Molecular Biotechnology & Bioinformatics** from Uppsala Univ
 ### Tech Stack & Tools
 
 - **Languages:** Python, R, SQL, JavaScript, Shell/Bash, PHP
-- **Data & ML:** Machine Learning Pipelines, Scikit-Learn, PyTorch, Docker, Explainable AI (SHAP, LIME), Feature Engineering
-- **Tools & Platforms:** Git, Linux/Bash, SLURM/UPPMAX HPC, DevSecOps Hooks
+- **Data Engineering & BI:** Apache Airflow, Snowflake, ELT / Star Schema Modeling, Power BI, Pandas
+- **Machine Learning & XAI:** PyTorch, Scikit-Learn, Explainable AI (SHAP, LIME), Feature Engineering
+- **Tools & Platforms:** Git, Docker / Docker Compose, Linux/Bash, SLURM/UPPMAX HPC, DevSecOps Hooks
 
 ---
 
